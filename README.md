@@ -1,0 +1,1 @@
+# cetrick-public-resource
